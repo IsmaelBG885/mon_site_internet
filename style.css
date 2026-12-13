@@ -1,0 +1,25 @@
+
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: red;
+    font-size: 40px;
+}
+
+h2 {
+    color: green;
+}
+
+p {
+    color: black;
+    font-size: 18px;
+}
+
+img {
+    width: 300px;
+    border-radius: 10px;
+}
